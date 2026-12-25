@@ -2,13 +2,13 @@
 name: collect-renpho-records-app-skill
 description: "文脈: RENPHOの記録。種類: アプリケーションスキル。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.5.2"
+  skill-version: "0.5.3"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "7.0.0"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
   dependencies: >-
-    github:junyatakechi/renpho-api-generic-logic-skill@^0.2.0,
-    github:junyatakechi/notion-cli-generic-logic-skill@^0.3.0
+    github:takechi-labs/renpho-api-generic-logic-skill@^0.2.0,
+    github:takechi-labs/notion-cli-generic-logic-skill@^0.3.0
 ---
 
 # 目的

@@ -15,7 +15,7 @@ RENPHO（体組成計）の測定を取得し、Notionの「体重記録」DBへ
 Claude Code では、次のようにクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/collect-renpho-records-app-skill.git ~/.claude/skills/collect-renpho-records-app-skill
+git clone https://github.com/takechi-labs/collect-renpho-records-app-skill.git ~/.claude/skills/collect-renpho-records-app-skill
 ```
 
 Codex では、`~/.claude/skills/` を `~/.agents/skills/` に替えてクローンする。
